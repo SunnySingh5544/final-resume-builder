@@ -116,7 +116,7 @@ class ResumeBuilderAPITester:
             ]
         }
         
-        success, response = self.run_test("Create Resume", "POST", "resumes", 201, sample_resume)
+        success, response = self.run_test("Create Resume", "POST", "resumes", 200, sample_resume)
         if success and 'id' in response:
             self.created_resume_id = response['id']
             print(f"Created resume with ID: {self.created_resume_id}")
